@@ -1,0 +1,5 @@
+{
+  "name": "Rwanda Voice",
+  "description": "An AI-powered e-Governance application for Rwanda that allows citizens to submit opinions, suggestions, and feedback to government policymakers. The app features AI-based sentiment analysis, topic modeling, and a dashboard for officials.",
+  "requestFramePermissions": []
+}
